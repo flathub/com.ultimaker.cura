@@ -56,8 +56,8 @@ modules:
 
     sources:
       - type: file
-        url: https://github.com/Ultimaker/Cura/releases/download/5.14.0/UltiMaker-Cura-5.14.0-linux-X64.AppImage
-        sha256: 988a2a67cce7ee7b9b9a843aad65ec4754d2ceb0a72e70eeaf884b995b75990f
+        url: https://github.com/Ultimaker/Cura/releases/download/5.14.1/UltiMaker-Cura-5.14.1-linux-X64.AppImage
+        sha256: fd0979f43ae902caad727b39bd774d478138cb9aed95a8f2f011766d1daf94d8
         dest-filename: Cura.AppImage
         x-checker-data:
           type: json
